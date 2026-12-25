@@ -37,7 +37,7 @@
     
     <!-- Right live summary metrics -->
     <text x="842" y="14" text-anchor="end" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">
-      <tspan fill="#ffffff" font-weight="600">4,852</tspan> Total Year  •  <tspan fill="#ffffff" font-weight="600">194</tspan> in 30D  •  Peak: <tspan fill="#ffffff" font-weight="600">29/day</tspan>
+      <tspan fill="#ffffff" font-weight="600">4,852</tspan> Total Year  •  <tspan fill="#ffffff" font-weight="600">189</tspan> in 30D  •  Peak: <tspan fill="#ffffff" font-weight="600">29/day</tspan>
     </text>
     <line x1="0" y1="26" x2="842" y2="26" stroke="#21262d" stroke-width="1"/>
   </g>
@@ -52,74 +52,71 @@
     <text x="40" y="129.8" text-anchor="end" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">19</text>
     <line x1="50" y1="87.5" x2="855" y2="87.5" stroke="#21262d" stroke-width="1" stroke-dasharray="3,3"/>
     <text x="40" y="91.5" text-anchor="end" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">29</text>
-    <text x="50.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Nov 24</text>
-    <text x="211.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Nov 30</text>
-    <text x="372.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dec 06</text>
-    <text x="533.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dec 12</text>
-    <text x="694.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dec 18</text>
-    <text x="855.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dec 24</text>
+    <text x="50.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Nov 25</text>
+    <text x="211.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dec 01</text>
+    <text x="372.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dec 07</text>
+    <text x="533.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dec 13</text>
+    <text x="694.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dec 19</text>
+    <text x="855.0" y="220" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dec 25</text>
   </g>
 
   <!-- Area Fill -->
-  <path class="flow-area" d="M 50.0,180.6 C 55.4,184.5 66.1,196.1 76.8,200.0 C 87.6,203.9 92.9,203.9 103.7,200.0 C 114.4,196.1 119.8,180.6 130.5,180.6 C 141.2,180.6 146.6,196.1 157.3,200.0 C 168.1,203.9 173.4,200.0 184.2,200.0 C 194.9,200.0 200.3,208.5 211.0,200.0 C 221.7,191.5 227.1,161.2 237.8,157.3 C 248.6,153.4 253.9,176.7 264.7,180.6 C 275.4,184.5 280.8,172.8 291.5,176.7 C 302.2,180.6 307.6,195.3 318.3,200.0 C 329.1,204.7 334.4,200.0 345.2,200.0 C 355.9,200.0 361.3,200.0 372.0,200.0 C 382.7,200.0 388.1,221.7 398.8,200.0 C 409.6,178.3 414.9,104.6 425.7,91.4 C 436.4,78.2 441.8,112.3 452.5,134.1 C 463.2,155.8 468.6,186.8 479.3,200.0 C 490.1,213.2 495.4,208.5 506.2,200.0 C 516.9,191.5 522.3,179.1 533.0,157.3 C 543.7,135.6 549.1,82.8 559.8,91.4 C 570.6,99.9 575.9,186.8 586.7,200.0 C 597.4,213.2 602.8,166.6 613.5,157.3 C 624.2,148.0 629.6,144.9 640.3,153.4 C 651.1,162.0 656.4,213.2 667.2,200.0 C 677.9,186.8 683.3,89.1 694.0,87.5 C 704.7,85.9 710.1,182.2 720.8,192.2 C 731.6,202.3 736.9,137.9 747.7,137.9 C 758.4,137.9 763.8,181.4 774.5,192.2 C 785.2,203.1 790.6,192.2 801.3,192.2 C 812.1,192.2 817.4,192.2 828.2,192.2 C 838.9,192.2 849.6,192.2 855.0,192.2 L 855.0,200 L 50.0,200 Z" fill="url(#curveGradient)"/>
+  <path class="flow-area" d="M 50.0,200.0 C 55.4,200.0 66.1,203.9 76.8,200.0 C 87.6,196.1 92.9,180.6 103.7,180.6 C 114.4,180.6 119.8,196.1 130.5,200.0 C 141.2,203.9 146.6,200.0 157.3,200.0 C 168.1,200.0 173.4,208.5 184.2,200.0 C 194.9,191.5 200.3,161.2 211.0,157.3 C 221.7,153.4 227.1,176.7 237.8,180.6 C 248.6,184.5 253.9,172.8 264.7,176.7 C 275.4,180.6 280.8,195.3 291.5,200.0 C 302.2,204.7 307.6,200.0 318.3,200.0 C 329.1,200.0 334.4,200.0 345.2,200.0 C 355.9,200.0 361.3,221.7 372.0,200.0 C 382.7,178.3 388.1,104.6 398.8,91.4 C 409.6,78.2 414.9,112.3 425.7,134.1 C 436.4,155.8 441.8,186.8 452.5,200.0 C 463.2,213.2 468.6,208.5 479.3,200.0 C 490.1,191.5 495.4,179.1 506.2,157.3 C 516.9,135.6 522.3,82.8 533.0,91.4 C 543.7,99.9 549.1,186.8 559.8,200.0 C 570.6,213.2 575.9,166.6 586.7,157.3 C 597.4,148.0 602.8,144.9 613.5,153.4 C 624.2,162.0 629.6,213.2 640.3,200.0 C 651.1,186.8 656.4,89.1 667.2,87.5 C 677.9,85.9 683.3,182.2 694.0,192.2 C 704.7,202.3 710.1,137.9 720.8,137.9 C 731.6,137.9 736.9,181.4 747.7,192.2 C 758.4,203.1 763.8,192.2 774.5,192.2 C 785.2,192.2 790.6,192.2 801.3,192.2 C 812.1,192.2 817.4,190.7 828.2,192.2 C 838.9,193.8 849.6,198.4 855.0,200.0 L 855.0,200 L 50.0,200 Z" fill="url(#curveGradient)"/>
 
   <!-- Spline Curve Line -->
-  <path class="flow-line" d="M 50.0,180.6 C 55.4,184.5 66.1,196.1 76.8,200.0 C 87.6,203.9 92.9,203.9 103.7,200.0 C 114.4,196.1 119.8,180.6 130.5,180.6 C 141.2,180.6 146.6,196.1 157.3,200.0 C 168.1,203.9 173.4,200.0 184.2,200.0 C 194.9,200.0 200.3,208.5 211.0,200.0 C 221.7,191.5 227.1,161.2 237.8,157.3 C 248.6,153.4 253.9,176.7 264.7,180.6 C 275.4,184.5 280.8,172.8 291.5,176.7 C 302.2,180.6 307.6,195.3 318.3,200.0 C 329.1,204.7 334.4,200.0 345.2,200.0 C 355.9,200.0 361.3,200.0 372.0,200.0 C 382.7,200.0 388.1,221.7 398.8,200.0 C 409.6,178.3 414.9,104.6 425.7,91.4 C 436.4,78.2 441.8,112.3 452.5,134.1 C 463.2,155.8 468.6,186.8 479.3,200.0 C 490.1,213.2 495.4,208.5 506.2,200.0 C 516.9,191.5 522.3,179.1 533.0,157.3 C 543.7,135.6 549.1,82.8 559.8,91.4 C 570.6,99.9 575.9,186.8 586.7,200.0 C 597.4,213.2 602.8,166.6 613.5,157.3 C 624.2,148.0 629.6,144.9 640.3,153.4 C 651.1,162.0 656.4,213.2 667.2,200.0 C 677.9,186.8 683.3,89.1 694.0,87.5 C 704.7,85.9 710.1,182.2 720.8,192.2 C 731.6,202.3 736.9,137.9 747.7,137.9 C 758.4,137.9 763.8,181.4 774.5,192.2 C 785.2,203.1 790.6,192.2 801.3,192.2 C 812.1,192.2 817.4,192.2 828.2,192.2 C 838.9,192.2 849.6,192.2 855.0,192.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="flow-line" d="M 50.0,200.0 C 55.4,200.0 66.1,203.9 76.8,200.0 C 87.6,196.1 92.9,180.6 103.7,180.6 C 114.4,180.6 119.8,196.1 130.5,200.0 C 141.2,203.9 146.6,200.0 157.3,200.0 C 168.1,200.0 173.4,208.5 184.2,200.0 C 194.9,191.5 200.3,161.2 211.0,157.3 C 221.7,153.4 227.1,176.7 237.8,180.6 C 248.6,184.5 253.9,172.8 264.7,176.7 C 275.4,180.6 280.8,195.3 291.5,200.0 C 302.2,204.7 307.6,200.0 318.3,200.0 C 329.1,200.0 334.4,200.0 345.2,200.0 C 355.9,200.0 361.3,221.7 372.0,200.0 C 382.7,178.3 388.1,104.6 398.8,91.4 C 409.6,78.2 414.9,112.3 425.7,134.1 C 436.4,155.8 441.8,186.8 452.5,200.0 C 463.2,213.2 468.6,208.5 479.3,200.0 C 490.1,191.5 495.4,179.1 506.2,157.3 C 516.9,135.6 522.3,82.8 533.0,91.4 C 543.7,99.9 549.1,186.8 559.8,200.0 C 570.6,213.2 575.9,166.6 586.7,157.3 C 597.4,148.0 602.8,144.9 613.5,153.4 C 624.2,162.0 629.6,213.2 640.3,200.0 C 651.1,186.8 656.4,89.1 667.2,87.5 C 677.9,85.9 683.3,182.2 694.0,192.2 C 704.7,202.3 710.1,137.9 720.8,137.9 C 731.6,137.9 736.9,181.4 747.7,192.2 C 758.4,203.1 763.8,192.2 774.5,192.2 C 785.2,192.2 790.6,192.2 801.3,192.2 C 812.1,192.2 817.4,190.7 828.2,192.2 C 838.9,193.8 849.6,198.4 855.0,200.0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Data Point Circles -->
   <g>
-    <circle cx="50.0" cy="180.6" r="2.8" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
-      <title>5 contributions on 2026-11-24</title>
-    </circle>
-    <circle cx="130.5" cy="180.6" r="2.8" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="103.7" cy="180.6" r="2.8" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>5 contributions on 2026-11-27</title>
     </circle>
-    <circle cx="237.8" cy="157.3" r="3.3" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="211.0" cy="157.3" r="3.3" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>11 contributions on 2026-12-01</title>
     </circle>
-    <circle cx="264.7" cy="180.6" r="2.8" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="237.8" cy="180.6" r="2.8" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>5 contributions on 2026-12-02</title>
     </circle>
-    <circle cx="291.5" cy="176.7" r="2.9" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="264.7" cy="176.7" r="2.9" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>6 contributions on 2026-12-03</title>
     </circle>
-    <circle cx="425.7" cy="91.4" r="4.4" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="398.8" cy="91.4" r="4.4" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>28 contributions on 2026-12-08</title>
     </circle>
-    <circle cx="452.5" cy="134.1" r="3.7" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="425.7" cy="134.1" r="3.7" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>17 contributions on 2026-12-09</title>
     </circle>
-    <circle cx="533.0" cy="157.3" r="3.3" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="506.2" cy="157.3" r="3.3" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>11 contributions on 2026-12-12</title>
     </circle>
-    <circle cx="559.8" cy="91.4" r="4.4" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="533.0" cy="91.4" r="4.4" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>28 contributions on 2026-12-13</title>
     </circle>
-    <circle cx="613.5" cy="157.3" r="3.3" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="586.7" cy="157.3" r="3.3" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>11 contributions on 2026-12-15</title>
     </circle>
-    <circle cx="640.3" cy="153.4" r="3.3" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="613.5" cy="153.4" r="3.3" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>12 contributions on 2026-12-16</title>
     </circle>
-    <circle cx="694.0" cy="87.5" r="4.5" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="667.2" cy="87.5" r="4.5" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>29 contributions on 2026-12-18</title>
     </circle>
-    <circle cx="720.8" cy="192.2" r="2.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="694.0" cy="192.2" r="2.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>2 contributions on 2026-12-19</title>
     </circle>
-    <circle cx="747.7" cy="137.9" r="3.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="720.8" cy="137.9" r="3.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>16 contributions on 2026-12-20</title>
     </circle>
-    <circle cx="774.5" cy="192.2" r="2.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="747.7" cy="192.2" r="2.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>2 contributions on 2026-12-21</title>
     </circle>
-    <circle cx="801.3" cy="192.2" r="2.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="774.5" cy="192.2" r="2.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>2 contributions on 2026-12-22</title>
     </circle>
-    <circle cx="828.2" cy="192.2" r="2.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="801.3" cy="192.2" r="2.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>2 contributions on 2026-12-23</title>
     </circle>
-    <circle cx="855.0" cy="192.2" r="2.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
+    <circle cx="828.2" cy="192.2" r="2.6" fill="#ffffff" stroke="#0d1117" stroke-width="1.5">
       <title>2 contributions on 2026-12-24</title>
     </circle>
   </g>
